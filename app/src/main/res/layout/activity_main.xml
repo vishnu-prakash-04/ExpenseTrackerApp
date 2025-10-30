@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/common_background"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/tv_current_budget"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Current Budget: ₹0.00"
+        android:textSize="22sp"
+        android:textColor="#212121"
+        android:layout_marginBottom="8dp"
+        android:textStyle="bold"
+        android:visibility="visible"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/tv_budget_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Set a budget to track"
+        android:textSize="16sp"
+        android:textColor="#757575"
+        android:layout_marginBottom="16dp"
+        android:visibility="visible"
+        android:gravity="center" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:hint="Set Budget"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_marginBottom="16dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_budget"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:textColorHint="#B0BEC5"
+            android:textSize="16sp"
+            android:gravity="center" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_add_expense"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Expense"
+        android:textColor="#FFFFFF"
+        android:textSize="19sp"
+        android:backgroundTint="#4CAF50"
+        app:cornerRadius="12dp"
+        android:layout_gravity="center"
+        android:padding="15dp"
+        android:elevation="4dp"
+        android:layout_marginBottom="8dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_view_expense"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="View Expense"
+        android:textColor="#FFFFFF"
+        android:textSize="19sp"
+        android:backgroundTint="#FF0000"
+        app:cornerRadius="12dp"
+        android:layout_gravity="center"
+        android:padding="15dp"
+        android:elevation="4dp"
+        android:layout_marginBottom="8dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_add_category"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Category"
+        android:textColor="#FFFFFF"
+        android:textSize="19sp"
+        android:backgroundTint="#9C27B0"
+        app:cornerRadius="12dp"
+        android:layout_gravity="center"
+        android:padding="15dp"
+        android:elevation="4dp"
+        android:layout_marginBottom="8dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_profile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Profile  "
+        android:textSize="19sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FF9800"
+        app:cornerRadius="12dp"
+        android:layout_gravity="center"
+        android:padding="15dp"
+        android:elevation="4dp"
+        android:layout_marginBottom="8dp" />
+</LinearLayout>
